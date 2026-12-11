@@ -4,7 +4,9 @@ version = "0.0.0"
 requires-python = ">=3.14,<3.15"
 dependencies = [
   "anyio>=4.16.0,<5",
-  "httpx2[brotli,http2,zstd]>=2.18.0",
+  # No upper bound: Dependabot reorders ranges on extras deps to "<3,>=X", which
+  # dependabot/fetch-metadata misreads as a major bump, skipping auto-merge (#71, #88).
+  "httpx2[brotli,http2,zstd]>=2.18.1",
   "markdownify>=1.2.4,<2",
   "pydantic>=2.14.4,<3",
   "selectolax>=1.0.2,<2",
@@ -15,10 +17,10 @@ dev = [
   "langchain-text-splitters>=1.2.0,<2",
   "mypy>=2.4.1,<3",
   "pymupdf>=2.2,<3",
-  "pypdf>=7.3.0,<8",
+  "pypdf>=7.3.1,<8",
   "pytest>=9.2.0,<10",
   "python-docx>=1.2.0,<2",
-  "ruff>=0.17.6,<1",
+  "ruff>=0.17.7,<1",
 ]
 
 [tool.uv]
