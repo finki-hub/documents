@@ -292,7 +292,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "anyio", specifier = ">=4.16.0,<5" },
-    { name = "httpx2", extras = ["brotli", "http2", "zstd"], specifier = ">=2.18.0,<3" },
+    { name = "httpx2", extras = ["brotli", "http2", "zstd"], specifier = ">=2.18.0" },
     { name = "markdownify", specifier = ">=1.2.4,<2" },
     { name = "pydantic", specifier = ">=2.14.4,<3" },
     { name = "selectolax", specifier = ">=1.0.2,<2" },
