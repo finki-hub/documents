@@ -213,7 +213,7 @@ def test_task3_source_config_contains_exact_approved_29_pages() -> None:
             "https://finki.ukim.mk/studii-2/vidovi-studii/dodiplomski-studii/",
             "mk",
             "programmes",
-            ".page-content__body",
+            "#tabs-14395-panel-studiski-programi",
         ),
         "ug-required-subjects": (
             "https://finki.ukim.mk/upisi/dodiplomski-studii/potrebni-predmeti/",
