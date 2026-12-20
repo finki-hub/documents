@@ -1,4 +1,4 @@
-<!-- title: Конкурс за Еразмус+ студентски мобилности за летниот семестар 2026/2027 (УКИМ) | source: erasmus-konkurs-studentska-mobilnost-leten-semestar-ukim-2026-27.pdf | authority_url: https://ukim.edu.mk/wp-content/uploads/2026/09/2026-2027_erasmuskonkurs_za_studentska_mobilnost_leten_semestar.pdf | document_date: 2026-09-01 | date_kind: published | date_precision: day | date_source: official_webpage | date_confidence: medium | current_status: current | last_verified: 2026-12-21 | published: 2026-09-01 | coverage_period: 2026/2027 | source_pages: 1-2 | assistant_note: Роковите за пријавување на овој конкурс (2 октомври и 30 октомври 2026) поминаа. УКИМ објавува посебен Еразмус+ конкурс за секој семестар, а конкурсот за зимскиот семестар обично излегува во пролет. За нови рокови упатувај на страницата за Еразмус+ на УКИМ и на Еразмус+ координаторот на ФИНКИ. Износот на стипендијата и условите важат за летниот семестар 2026/2027. | TIER A extraction; reviewed against the rendered PDF -->
+<!-- title: Конкурс за Еразмус+ студентски мобилности за летниот семестар 2026/2027 (УКИМ) | source: erasmus-konkurs-studentska-mobilnost-leten-semestar-ukim-2026-27.pdf | authority_url: https://ukim.edu.mk/wp-content/uploads/2026/09/2026-2027_erasmuskonkurs_za_studentska_mobilnost_leten_semestar.pdf | document_date: 2026-09-01 | date_kind: published | date_precision: day | date_source: official_webpage | date_confidence: medium | current_status: current | last_verified: 2026-12-21 | published: 2026-09-01 | coverage_period: 2026/2027 | source_pages: 1-2 | assistant_note: Роковите за пријавување на овој конкурс (2 октомври и 30 октомври 2026) поминаа. За нови рокови упатувај на страницата за Еразмус+ на УКИМ и на Еразмус+ координаторот на ФИНКИ. Износот на стипендијата и условите важат за летниот семестар 2026/2027. | TIER A extraction; reviewed against the rendered PDF -->
 
 # Конкурс за студентски мобилности во рамки на програмата ЕРАЗМУС+ – летен семестар 2026/2027
 
@@ -16,7 +16,7 @@
 
 Конкурсот се однесува на студентски мобилности за студирање и студентски мобилности за пракса/стажирање.
 
-## Времетраење на Еразмус+ мобилноста
+## Времетраење на мобилноста (Еразмус+)
 
 1. Студентска мобилност за студирање
    - за студенти од сите три циклуси: еден семестар (летен семестар)
@@ -39,7 +39,7 @@
 
 Странските државјани треба да имаат регулиран престој во Република Северна Македонија и денарска сметка во банка.
 
-## Потребни документи за Еразмус+ мобилност на студенти
+## Потребни документи за мобилност на студенти (Еразмус+)
 
 Сите документи за аплицирање се достапни на интернет-страната на Универзитетот Меѓународна соработка- ERASMUS+ или интернет-страната на факултетот:
 
