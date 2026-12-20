@@ -204,14 +204,14 @@ content_selectors = [".page-content__body"]
 
 [[sources]]
 id = "ug-study-programmes-catalog"
-title = "Додипломски студии: студиски програми, распоред и упатства – ФИНКИ"
+title = "Додипломски студии: студиски програми по акредитација – ФИНКИ"
 source_url = "https://finki.ukim.mk/studii-2/vidovi-studii/dodiplomski-studii/"
 canonical_url = "https://finki.ukim.mk/studii-2/vidovi-studii/dodiplomski-studii/"
 language = "mk"
 category = "programmes"
 content_kind = "link-catalog"
 last_verified = "2026-12-20"
-content_selectors = [".page-content__body"]
+content_selectors = ["#tabs-14395-panel-studiski-programi"]
 
 [[sources]]
 id = "ug-required-subjects"
