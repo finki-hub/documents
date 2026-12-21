@@ -178,3 +178,16 @@ Custom `--sources` and `--aggregate` CLI paths must stay inside this repository;
 parent traversal, symlinks, junctions, and nonregular input files are rejected.
 
 Reviewer workflow: inspect every generated `finki-static-page` block, confirm the visible source and canonical URLs, check for prohibited or stale material, run `--check` and `--verify-live`, and review the resulting diff before accepting a change. Curated `website-reference/` pages are published as `website/` entries in the RAG release bundle and synced by the chat-bot's `sync_rag_corpus`; they remain lower-authority informational material. The full generated `website/` snapshots remain ignored and must not be ingested; they are an unreviewed crawl, not a curated reference corpus.
+
+## Scheduled source freshness check
+
+The `Source freshness` workflow (`.github/workflows/freshness.yml`) runs every Monday and on demand. It fails, which emails the repository's watchers, when:
+
+- a curated website-reference page no longer matches the live page (`--verify-live` lists every changed page), or a source's `last_verified` is older than the 180-day review limit;
+- a processed document's raw original differs from the file at its `authority_url`, the URL now serves an HTML page instead of a file, or the URL is unreachable.
+
+```bash
+uv run --locked python -m tools.source_freshness
+```
+
+Documents whose authority URL is known not to serve the raw file (an index page, a sign-in redirect, a removed upload) are listed with a reason in `source-freshness-exceptions.toml`. The check also fails when an exception no longer applies, so remove it once the URL serves the file again. A failure is a prompt to review the new original, not an automatic update: re-transcribe or re-verify the document, update its header and METADATA.md, and sync production as usual.

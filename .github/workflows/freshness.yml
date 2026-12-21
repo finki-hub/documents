@@ -1,0 +1,38 @@
+name: Source freshness
+
+on:
+  schedule:
+    # Mondays at 06:17 UTC.
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: freshness
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check sources against live originals
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up uv and Python
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: "0.13.6"
+          enable-cache: true
+          python-version: "3.14"
+
+      - name: Compare website reference pages with the live site
+        run: uv run --locked --no-build python -m tools.website_reference --verify-live
+
+      - name: Compare raw originals with their authority URLs
+        if: ${{ !cancelled() }}
+        run: uv run --locked --no-build python -m tools.source_freshness

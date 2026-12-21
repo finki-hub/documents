@@ -1,0 +1,24 @@
+# Documents whose authority URL is known not to serve the same file as raw/.
+# `python -m tools.source_freshness` fails when any other document differs from its
+# authority URL, or when an exception below no longer applies.
+# status: changed | not_a_file | unreachable
+
+[[exception]]
+document = "partnerstvo-industrija"
+status = "not_a_file"
+reason = "SharePoint link redirects automated clients to a Microsoft sign-in page; currency was user-confirmed (METADATA.md)."
+
+[[exception]]
+document = "pravilnik-studii-prv-vtor-ciklus-ukim-417-2019"
+status = "not_a_file"
+reason = "Authority URL is UKIM's normative-acts index page; the raw PDF comes from archive.ukim.edu.mk (METADATA.md source table)."
+
+[[exception]]
+document = "pravilnik-za-rabota-na-ovlasteno-lice-za-prierm-na-prijavi-na-korupcija"
+status = "unreachable"
+reason = "Former FINKI upload returns HTTP 404 since 2026-11-14; no replacement copy found."
+
+[[exception]]
+document = "правилник-за-дисциплинска-одговорност-на-студентите"
+status = "not_a_file"
+reason = "Authority URL is FINKI's legal-acts index page; the raw DOCX was supplied directly."

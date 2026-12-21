@@ -1142,10 +1142,13 @@ def verify_live(
                 live = await _fetch_reference_pages(sources, live_client)
         else:
             live = await _fetch_reference_pages(sources, client)
-        for page in live:
-            tracked_page = tracked_by_id[page.source_id]
-            if page.content_sha256 != tracked_page.content_sha256:
-                raise _error(f"live hash differs for {page.source_id}")
+        changed = [
+            page.source_id
+            for page in live
+            if page.content_sha256 != tracked_by_id[page.source_id].content_sha256
+        ]
+        if changed:
+            raise _error(f"live hash differs for {', '.join(changed)}")
 
     anyio.run(verify)
 
