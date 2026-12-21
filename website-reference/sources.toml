@@ -311,3 +311,47 @@ category = "international-study"
 content_kind = "prose"
 last_verified = "2026-09-07"
 content_selectors = [".page-content__body"]
+
+[[sources]]
+id = "student-office"
+title = "Студентска служба на ФИНКИ: локација, работно време и контакт"
+source_url = "https://finki.ukim.mk/studii-2/poddrshka/studentska-sluzhba/"
+canonical_url = "https://finki.ukim.mk/studii-2/poddrshka/studentska-sluzhba/"
+language = "mk"
+category = "contact"
+content_kind = "prose"
+last_verified = "2026-12-21"
+content_selectors = [".page-content__body"]
+
+[[sources]]
+id = "thesis-procedure"
+title = "Процедура за дипломска работа – ФИНКИ"
+source_url = "https://finki.ukim.mk/studii-2/poddrshka/procedura-za-diplomska-rabota/"
+canonical_url = "https://finki.ukim.mk/studii-2/poddrshka/procedura-za-diplomska-rabota/"
+language = "mk"
+category = "thesis-internship"
+content_kind = "prose"
+last_verified = "2026-12-21"
+content_selectors = [".page-content__body"]
+
+[[sources]]
+id = "masters-programmes-catalog"
+title = "Магистерски студии: студиски програми од втор циклус – ФИНКИ"
+source_url = "https://finki.ukim.mk/studii-2/vidovi-studii/magisterski-studii-2/"
+canonical_url = "https://finki.ukim.mk/studii-2/vidovi-studii/magisterski-studii-2/"
+language = "mk"
+category = "programmes"
+content_kind = "link-catalog"
+last_verified = "2026-12-21"
+content_selectors = [".page-content__body"]
+
+[[sources]]
+id = "finki-contact"
+title = "Контакт: адреса, телефони и е-пошта на ФИНКИ"
+source_url = "https://finki.ukim.mk/kontakt/"
+canonical_url = "https://finki.ukim.mk/kontakt/"
+language = "mk"
+category = "contact"
+content_kind = "prose"
+last_verified = "2026-12-21"
+content_selectors = [".contact-card--info"]
