@@ -337,6 +337,36 @@ sha256: 37736d0c5043235b6de7eb2f08c97030df202b1064ac880a9e14e81ea05857af
 - Центар за одржување и развој на универзитетски сервиси; [Раководител](https://finki.ukim.mk/kadar/d-r-ivan-chorbev/)
 <!-- finki-static-page:end -->
 
+<!-- finki-static-page:start id=finki-contact -->
+source_url: https://finki.ukim.mk/kontakt/
+canonical_url: https://finki.ukim.mk/kontakt/
+language: mk
+category: contact
+content_kind: prose
+last_verified: 2026-12-21
+title: Контакт: адреса, телефони и е-пошта на ФИНКИ
+sha256: d96c442bd91af0c6448db28f041027e1eaeaa7c9b7eb069436da3b98c6950d53
+
+Факултет за информатички науки и компјутерско инженерство
+“Руѓер Бошковиќ” 16 P.O. Box 393 1000 Скопје, Република Македонија
+
+Декан
+
++389 2/ 3070-377
+
+Студентски прашања
+
++389 70/302-440
+
+Факс
+
++389 2/ 3088-222
+
+E-mail
+
+[contact@finki.ukim.mk](mailto:contact@finki.ukim.mk)
+<!-- finki-static-page:end -->
+
 <!-- finki-static-page:start id=finki-deanery -->
 source_url: https://finki.ukim.mk/za-nas/rakovodstvo-i-organizacija/dekanat/
 canonical_url: https://finki.ukim.mk/za-nas/rakovodstvo-i-organizacija/dekanat/
@@ -962,6 +992,51 @@ sha256: d77c1d8e51dbfddec69bf451c99061573bc5c42f2e391e1c9e4cb5f0aa64aa25
 Покрај општите услови, кандидатите треба да ги исполнуваат и специфичните услови утврдени со студиската програма за која аплицираат, доколку такви се предвидени.
 <!-- finki-static-page:end -->
 
+<!-- finki-static-page:start id=masters-programmes-catalog -->
+source_url: https://finki.ukim.mk/studii-2/vidovi-studii/magisterski-studii-2/
+canonical_url: https://finki.ukim.mk/studii-2/vidovi-studii/magisterski-studii-2/
+language: mk
+category: programmes
+content_kind: link-catalog
+last_verified: 2026-12-21
+title: Магистерски студии: студиски програми од втор циклус – ФИНКИ
+sha256: 4a65c7f5fea81e17f931a8f899ea9f756f341bc2095e6fb5175b4b50689fcdb4
+
+[Нови студиски програми](https://finki.ukim.mk/studii-2/vidovi-studii/magisterski-studii-2/)
+[Стари студиски програми](https://finki.ukim.mk/studii-2/vidovi-studii/magisterski-studii-2/stari-studiski-programi/)
+
+## Нови студиски програми од Втор циклус на ФИНКИ од 2023
+
+- [Data science in computer science and engineering (1 year)](https://finki.ukim.mk/en/master-program/DS23_1/) EN
+- [Безбедност, криптографија и кодирање (1 година)](https://finki.ukim.mk/master-program/BKK23_1/)
+- [Security, Cryptography and Coding (1 year)](https://finki.ukim.mk/en/master-program/BKK23_1/) EN
+- [Биоинформатика (1 година)](https://finki.ukim.mk/master-program/BI23_1/)
+- [Едукација со ИКТ (1 година)](https://finki.ukim.mk/master-program/EDU23_1/)
+- [Интелигентни системи (1 година)](https://finki.ukim.mk/master-program/IS23_1/)
+- [Интернет технологии и сајбер безбедност (1 година)](https://finki.ukim.mk/master-program/ITCS23_1/)
+- [Internet Technologies and cyber security (1 year)](https://finki.ukim.mk/en/master-program/ITCS23_1/) EN
+- [Компјутерски науки (1 година)](https://finki.ukim.mk/master-program/KN23_1/)
+- [Пресметување во облак (1 година)](https://finki.ukim.mk/master-program/CC23_1/)
+- [Софтвер за вградливи системи (1 година)](https://finki.ukim.mk/master-program/SVS23_1/)
+- [Софтверско инженерство (1 година)](https://finki.ukim.mk/master-program/SI23_1/)
+- [Управување во информатички технологии (1 година)](https://finki.ukim.mk/master-program/ITM23_1/)
+- [IT management (1 year)](https://finki.ukim.mk/en/master-program/ITM23_1/) EN
+- [Безбедност, криптографија и кодирање (2 години)](https://finki.ukim.mk/master-program/BKK23_2/)
+- [Security, Cryptography and Coding (2 years)](https://finki.ukim.mk/en/master-program/BKK23_2/) EN
+- [Биоинформатика (2 години)](https://finki.ukim.mk/master-program/BI23_2/)
+- [Пресметување во облак (2 години)](https://finki.ukim.mk/master-program/CC23_2/)
+- [Статистика и аналитика на податоци (2 години)](https://finki.ukim.mk/master-program/SAP23_2/)
+- [Управување во информатички технологии (2 години)](https://finki.ukim.mk/master-program/ITM23_2/)
+- [Софтверско инженерство (2 години)](https://finki.ukim.mk/master-program/SI23_2/)
+
+## Останати
+
+- [Еко-информатика (1 година)](https://finki.ukim.mk/master-program/EI23_1/)
+- [Статистика и аналитика на податоци (1 година)](https://finki.ukim.mk/master-program/SAP23_1/)
+
+- [https://oldsite.finki.ukim.mk/mk/magisterski\_studii](https://oldsite.finki.ukim.mk/mk/magisterski_studii)
+<!-- finki-static-page:end -->
+
 <!-- finki-static-page:start id=masters-required-documents -->
 source_url: https://finki.ukim.mk/upisi/magisterski-studii/potrebni-dokumenti/
 canonical_url: https://finki.ukim.mk/upisi/magisterski-studii/potrebni-dokumenti/
@@ -1188,6 +1263,62 @@ sha256: 65eed3434a5928246d685191da3b63dfe31d8ef4139fc33017a217e61b090d30
 - [Образец 14 Барање за задоцнет упис](https://finki.ukim.mk/wp-content/uploads/2026/06/obrazec_14_baranje_za_zadocnet_upis.pdf)
 - [Образец 15 Барање за запишување дополнителни предмети и ЕКТС](https://finki.ukim.mk/wp-content/uploads/2026/06/obrazec_15_baranje_za_zapishuvanje_dopolnitelni_predmeti_i_ekts.pdf)
 - [Образец 16 Барање промена на презиме](https://finki.ukim.mk/wp-content/uploads/2026/08/obrazec_16_baranje_promena_na_prezime.pdf)
+<!-- finki-static-page:end -->
+
+<!-- finki-static-page:start id=student-office -->
+source_url: https://finki.ukim.mk/studii-2/poddrshka/studentska-sluzhba/
+canonical_url: https://finki.ukim.mk/studii-2/poddrshka/studentska-sluzhba/
+language: mk
+category: contact
+content_kind: prose
+last_verified: 2026-12-21
+title: Студентска служба на ФИНКИ: локација, работно време и контакт
+sha256: f30bb235897e9f419913e1f775f69da0184bbd32daa35c37bbdcc31320a685a3
+
+Просториите на Студентската служба на ФИНКИ се наоѓаат спроти кабинет 117.
+
+Студентската служба е достапна за студентите секој работен ден, во период од 09:00 – 12:00 часот.
+
+Информации за референтите кои работат во студентската служба можете да најдете на следниот [линк](https://finki.ukim.mk/kadar/?kat=oddel-studentski-prashanja).
+
+Контакт
+
+E-mail: [studentski@finki.ukim.mk](mailto:studentski@finki.ukim.mk)
+
+Моб: 070/302-440 (13:00 часот до 15:00 часот )
+<!-- finki-static-page:end -->
+
+<!-- finki-static-page:start id=thesis-procedure -->
+source_url: https://finki.ukim.mk/studii-2/poddrshka/procedura-za-diplomska-rabota/
+canonical_url: https://finki.ukim.mk/studii-2/poddrshka/procedura-za-diplomska-rabota/
+language: mk
+category: thesis-internship
+content_kind: prose
+last_verified: 2026-12-21
+title: Процедура за дипломска работа – ФИНКИ
+sha256: 34b98f06c48842e2cea1445a4e8c499fe549e605f8b13241b3eca31e1f018d80
+
+Дипломската се запишува на почеток на семестар. Студентот не мора да има избрано ментор при запишување на семестарот, но мора да има избрано ментор при заверката на семестарот. Менторот се потпишува во индексот кај предметот Дипломска работа.
+
+—
+
+Дипломската работа најрано може да се запише при првото запишување на летниот семестар во трета година за 3 годишните или четврта година за 4 годишните студии.
+
+—
+
+Дипломската работа се пријавува од наставно-научна област која постои на Факултетот и се работи под надзор на ментор.
+
+—
+
+Ментор на дипломскиот труд може да биде наставник избран во наставно-научно звање на Факултетот.
+
+—
+
+Дипломската студентот може да ја пријави доколку има освоени минимум 168 ЕКТС кредити на тригодишните, односно 228 кредити на четиригодишните студиски програми . Се проверува во системот или во досието дали е исполнет овој предусловот.
+
+—
+
+Пријавувањето на дипломската се одвива според процедурата дефинирана на [оваа страна](http://diplomski.finki.ukim.mk/).
 <!-- finki-static-page:end -->
 
 <!-- finki-static-page:start id=transfer-from-another-faculty -->

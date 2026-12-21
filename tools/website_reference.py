@@ -153,6 +153,7 @@ _APPROVED_MK_ROUTE_PATHS = frozenset(
     {
         "/elektronski-dokumenti/",
         "/fokus-lab/",
+        "/kontakt/",
         "/procedura-za-ponishtuvanje-na-ocena/",
         "/pravila-za-zapishuvanje-na-predmeti/",
     }
@@ -502,10 +503,18 @@ def has_substantive_prose(markdown: str) -> bool:
 
 
 def is_navigation_shaped(markdown: str, *, ignore_headings: bool = False) -> bool:
-    """Return whether normalized non-link labels repeat at least three times."""
+    """Return whether normalized non-link labels repeat at least three times.
+
+    Lines without letters or digits, such as dividers, are ignored; link lines
+    always count, even when the link label is only an icon.
+    """
     labels: dict[str, int] = {}
     for line in markdown.splitlines():
         if ignore_headings and _MARKDOWN_HEADING.fullmatch(line):
+            continue
+        # A divider such as "—", "***" or a table rule carries no label and no link,
+        # so its repeats are not a menu. Icon-only links still count as labels.
+        if not any(character.isalnum() for character in line):
             continue
         line = _MARKDOWN_LINK.sub(r"\1", line)
         normalized = " ".join(re.sub(r"^[\s>*#-]+", "", line).split()).casefold()
