@@ -59,6 +59,9 @@ class SourceCheck:
 class KnownException:
     status: Status
     reason: str
+    # Access differs between networks (e.g. bot protection on CI runners), so an
+    # unchanged result is also accepted instead of reported as a stale exception.
+    intermittent: bool = False
 
 
 def fetch_url(url: str) -> Fetched:
@@ -135,21 +138,29 @@ def load_exceptions(path: Path) -> dict[str, KnownException]:
         raise TypeError(f"{path.name}: [[exception]] must be an array of tables")
     exceptions: dict[str, KnownException] = {}
     for entry in entries:
-        if not isinstance(entry, dict):
-            raise TypeError(f"{path.name}: each exception must be a table")
-        document = entry.get("document")
-        status = entry.get("status")
-        reason = entry.get("reason")
-        if not isinstance(document, str) or not document:
-            raise ValueError(f"{path.name}: exception without a document")
-        if status not in STATUSES or status == "unchanged":
-            raise ValueError(f"{path.name}: {document}: invalid status {status!r}")
-        if not isinstance(reason, str) or not reason.strip():
-            raise ValueError(f"{path.name}: {document}: an exception needs a reason")
+        document, known = _parse_exception(entry, path.name)
         if document in exceptions:
             raise ValueError(f"{path.name}: duplicate exception for {document}")
-        exceptions[document] = KnownException(status, reason.strip())
+        exceptions[document] = known
     return exceptions
+
+
+def _parse_exception(entry: object, filename: str) -> tuple[str, KnownException]:
+    if not isinstance(entry, dict):
+        raise TypeError(f"{filename}: each exception must be a table")
+    document = entry.get("document")
+    status = entry.get("status")
+    reason = entry.get("reason")
+    intermittent = entry.get("intermittent", False)
+    if not isinstance(document, str) or not document:
+        raise ValueError(f"{filename}: exception without a document")
+    if status not in STATUSES or status == "unchanged":
+        raise ValueError(f"{filename}: {document}: invalid status {status!r}")
+    if not isinstance(reason, str) or not reason.strip():
+        raise ValueError(f"{filename}: {document}: an exception needs a reason")
+    if not isinstance(intermittent, bool):
+        raise TypeError(f"{filename}: {document}: intermittent must be true or false")
+    return document, KnownException(status, reason.strip(), intermittent)
 
 
 def problems(
@@ -161,7 +172,7 @@ def problems(
     for check in checks:
         known = exceptions.get(check.document)
         if check.status == "unchanged":
-            if known is not None:
+            if known is not None and not known.intermittent:
                 found.append(
                     f"{check.document}: listed as {known.status} but the authority URL "
                     "now serves the raw file; remove the exception"
@@ -183,13 +194,13 @@ def main(
     *,
     fetch: Fetcher = fetch_url,
     repo_root: Path = _ROOT,
+    exceptions_path: Path = DEFAULT_EXCEPTIONS,
 ) -> int:
     parser = argparse.ArgumentParser(
         description="Check raw originals against authority URLs"
     )
-    parser.add_argument("--exceptions", type=Path, default=DEFAULT_EXCEPTIONS)
-    arguments = parser.parse_args(argv)
-    exceptions = load_exceptions(arguments.exceptions)
+    parser.parse_args(argv)
+    exceptions = load_exceptions(exceptions_path)
     checks = check_corpus(repo_root, fetch)
     for check in checks:
         known = exceptions.get(check.document)

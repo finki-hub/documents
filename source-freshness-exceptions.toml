@@ -22,3 +22,9 @@ reason = "Former FINKI upload returns HTTP 404 since 2026-11-14; no replacement 
 document = "правилник-за-дисциплинска-одговорност-на-студентите"
 status = "not_a_file"
 reason = "Authority URL is FINKI's legal-acts index page; the raw DOCX was supplied directly."
+
+[[exception]]
+document = "zakon-zashtita-lichni-podatoci-42-2020"
+status = "not_a_file"
+intermittent = true
+reason = "azlp.mk serves an HTML page instead of the PDF to GitHub-hosted runners (likely bot protection); from other networks the PDF matches raw/."
