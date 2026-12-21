@@ -2,7 +2,7 @@
 
 Audit date: **2026-09-07**
 
-UKIM study-rules addition reviewed: **2026-10-16**; Annex 1 addition reviewed: **2026-11-14**; UKIM corruption-officer act added: **2026-11-21**; FINKI 2024/25–2025/26 self-evaluation and UKIM foreign-student guide added, FINKI statute re-transcribed and FINKI rules of procedure added, FINKI 2026/27 study contracts, UKIM single-parent tuition decision and UKIM doctoral calendar 2026/27 added: **2026-12-20**; UKIM 2026/27 enrolment calls, Erasmus+ summer-semester call and generative-AI declaration added: **2026-12-21** (53 processed documents; the earlier corpus-wide audit date is unchanged).
+UKIM study-rules addition reviewed: **2026-10-16**; Annex 1 addition reviewed: **2026-11-14**; UKIM corruption-officer act added: **2026-11-21**; FINKI 2024/25–2025/26 self-evaluation and UKIM foreign-student guide added, FINKI statute re-transcribed and FINKI rules of procedure added, FINKI 2026/27 study contracts, UKIM single-parent tuition decision and UKIM doctoral calendar 2026/27 added: **2026-12-20**; UKIM 2026/27 enrolment calls, Erasmus+ summer-semester call and generative-AI declaration added, and the consolidated Law on Higher Education (through 124/2025) added with the 2018 text kept as historical: **2026-12-21** (54 processed documents; the earlier corpus-wide audit date is unchanged).
 
 This ledger records the authority evidence behind the machine-readable headers in `processed/`. It deliberately distinguishes an act's legal date from a report's coverage period, a consolidated text's amendment cutoff, and a file's technical timestamps.
 
@@ -72,7 +72,8 @@ This ledger records the authority evidence behind the machine-readable headers i
 | `zakon-studentski-standard-111-2026` | 111/2026 | published / gazette_issue | presumed_current | Consolidated from Gazette 15/2013 through 111/2026; the calendar publication date and exhaustive later-act check remain unresolved; [Official Gazette portal](https://slvesnik.com.mk/). |
 | `zakon-subvencioniran-studentski-obrok-74-2025` | 74/2025 | published / gazette_issue | presumed_current | Consolidated from Gazette 31/2020 through 74/2025; [Official Gazette portal](https://slvesnik.com.mk/). |
 | `zakon-za-formiranje-na-finki` | 2010-12-30 | published / day | foundational | Official Gazette 171/2010; applies from 2011-01-01 and enters into force on the eighth day after publication. |
-| `zakon-za-visokoto-obrazovanie-nov` | 2018-05-02 | adopted / day | currentness_unresolved | Adoption/promulgation date is printed; exact Gazette publication and the current consolidated amendment trail were not established. |
+| `zakon-za-visokoto-obrazovanie-124-2025` | 2018-05-08 | published / day | presumed_current | Gazette 82/2018 consolidated through 58/2024 by the Agency for Quality in Higher Education (byte-identical copy at UKLO), plus the one-sentence 124/2025 amendment to Art. 42(3) applied from the gazette issue (in force 2025-06-27). The 154/2019 issue is cited as an amendment but its content was not established; 76/2020 was a temporary state-of-emergency decree. A new higher-education bill was before Parliament in 2026 and not adopted as of the last check. |
+| `zakon-za-visokoto-obrazovanie-nov` | 2018-05-02 | adopted / day | historical | Original 2018 text (Gazette 82/2018) without later amendments; kept for the original wording. Arts. 42, 187 and the new 170-а/170-б differ in the current law (see `zakon-za-visokoto-obrazovanie-124-2025`). |
 | `zakon-zashtita-lichni-podatoci-42-2020` | 2020-02-16 | published / day | presumed_current | Official Gazette 42/2020, consolidated with 294/2021 and 101/2025; [Official Gazette portal](https://slvesnik.com.mk/). |
 | `правилник-за-дисциплинска-одговорност-на-студентите` | unresolved | unresolved / none | authority_unresolved | Supplied DOCX contains blank placeholders and no adoption date, archive number, or publication record. |
 
@@ -128,6 +129,7 @@ The 33 direct-file URLs originally in this list were downloaded and verified byt
 - `zakon-studentski-standard-111-2026` — <https://portal.mdt.gov.mk/post-body-files/zakoni-mon-file-GeVe.docx>
 - `zakon-subvencioniran-studentski-obrok-74-2025` — <https://portal.mdt.gov.mk/post-body-files/zakoni-mon-file-U1XW.pdf>
 - `zakon-za-formiranje-na-finki` — <https://finki.ukim.mk/wp-content/uploads/2026/06/zakon_za_formiranje_na_finki.pdf>
+- `zakon-za-visokoto-obrazovanie-124-2025` — <https://akvo.mk/wp-content/uploads/akvo-docs/PROPISI/ZAKONI-AKTI/01-Zakon-za-visoko-obrazovanie-konsolidiran-2024.pdf>; 124/2025 amendment: <https://sonk.org.mk/dokument/zakon-za-izmenuvanje-na-zakonot-za-visokoto-obrazovanie-sl-vesnik-na-rsm-br-124-od-19-06-2025/>
 - `zakon-za-visokoto-obrazovanie-nov` — <https://finki.ukim.mk/wp-content/uploads/2026/06/zakon_za_visokoto_obrazovanie_nov.pdf>
 - `zakon-zashtita-lichni-podatoci-42-2020` — <https://azlp.mk/wp-content/uploads/2022/11/zakon_za_zastita_na_licnite_podatoci.pdf>
 - `правилник-за-дисциплинска-одговорност-на-студентите` — <https://finki.ukim.mk/za-nas/administracija-i-dokumenti/pravni-akti-i-dokumenti/>
