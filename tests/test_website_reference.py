@@ -87,7 +87,7 @@ def _refresh_with_responses(
     return requested
 
 
-def test_task3_source_config_contains_exact_approved_29_pages() -> None:
+def test_source_config_contains_exact_approved_pages() -> None:
     expected = {
         "finki-about": (
             "https://finki.ukim.mk/za-nas/nastavno-nauchna-dejnost/za-fakultetot/",
@@ -1199,6 +1199,13 @@ def test_navigation_shape_ignores_repeated_separator_lines() -> None:
     assert not is_navigation_shaped(separated)
     assert not is_navigation_shaped("***\n—\n***\n—\n***")
     assert is_navigation_shaped("\n\n—\n\n".join(["Студии"] * 3))
+    tables = "\n\n".join(
+        f"| Семестар {index} | Кредити |\n| --- | --- |\n| Предмет број {index} | 6 |"
+        for index in range(3)
+    )
+    assert not is_navigation_shaped(tables)
+    icon_menu = "\n".join(f"[→](https://finki.ukim.mk/{index}/)" for index in range(3))
+    assert is_navigation_shaped(icon_menu)
 
 
 @pytest.mark.parametrize(
