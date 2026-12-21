@@ -114,14 +114,16 @@ def test_main_exit_codes(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> 
     exceptions.write_text("", encoding="utf-8")
 
     ok = source_freshness.main(
-        ["--exceptions", str(exceptions)],
+        [],
+        exceptions_path=exceptions,
         fetch=_fetcher(
             {"https://finki.ukim.mk/doc.pdf": Fetched(_PDF, "application/pdf")}
         ),
         repo_root=root,
     )
     failed = source_freshness.main(
-        ["--exceptions", str(exceptions)],
+        [],
+        exceptions_path=exceptions,
         fetch=_fetcher({"https://finki.ukim.mk/doc.pdf": FetchError("HTTP 500")}),
         repo_root=root,
     )
@@ -164,3 +166,17 @@ def test_repository_exceptions_file_is_valid() -> None:
 
     assert exceptions
     assert all((processed / f"{name}.md").is_file() for name in exceptions)
+
+
+def test_intermittent_exception_accepts_an_unchanged_result(tmp_path: Path) -> None:
+    root = _corpus(tmp_path, {"doc": "https://finki.ukim.mk/doc.pdf"})
+    fetch = _fetcher(
+        {"https://finki.ukim.mk/doc.pdf": Fetched(_PDF, "application/pdf")}
+    )
+    checks = source_freshness.check_corpus(root, fetch)
+
+    flaky = {"doc": KnownException("not_a_file", "bot check", intermittent=True)}
+    strict = {"doc": KnownException("not_a_file", "bot check")}
+
+    assert source_freshness.problems(checks, flaky) == []
+    assert len(source_freshness.problems(checks, strict)) == 1
