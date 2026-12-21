@@ -98,6 +98,7 @@ def test_audit_rejects_invalid_authority_url(
         "https://finki.ukim.mk/document.pdf",
         "https://ukim.edu.mk/document.pdf",
         "https://portal.mdt.gov.mk/document.pdf",
+        "https://akvo.mk/document.pdf",
         "https://azlp.mk/document.pdf",
         "https://slvesnik.com.mk/",
         "https://finkiukim-my.sharepoint.com/:w:/g/personal/webadmin_finki_ukim_mk/Edd0HpQSmINIg35ovJGIItYBiZFzz3Vj3KdKGCck87oYKw",
@@ -239,7 +240,7 @@ def test_reviewed_corpus_satisfies_canonical_metadata_contract() -> None:
 
     statuses = preprocess.audit_corpus(repo_root / "processed", repo_root / "raw")
 
-    assert sum(statuses.values()) == 53
+    assert sum(statuses.values()) == 54
 
     documents = document_metadata.validated_corpus(
         repo_root / "processed", repo_root / "raw"

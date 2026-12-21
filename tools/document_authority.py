@@ -5,6 +5,7 @@ AuthorityUrlError = Literal["invalid", "unofficial"]
 
 OFFICIAL_AUTHORITY_HOSTS: Final = frozenset(
     {
+        "akvo.mk",
         "azlp.mk",
         "finki.ukim.mk",
         "finkiukim-my.sharepoint.com",
