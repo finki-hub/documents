@@ -13,7 +13,7 @@ dependencies = [
 [dependency-groups]
 dev = [
   "langchain-text-splitters>=1.2.0",
-  "mypy>=2.4.1",
+  "mypy>=2.5.0",
   "pymupdf>=2.2",
   "pypdf>=7.4.1",
   "pytest>=9.2.0",
