@@ -9,6 +9,7 @@ OFFICIAL_AUTHORITY_HOSTS: Final = frozenset(
         "azlp.mk",
         "finki.ukim.mk",
         "finkiukim-my.sharepoint.com",
+        "oldsite.finki.ukim.mk",
         "portal.mdt.gov.mk",
         "slvesnik.com.mk",
         "ukim.edu.mk",
