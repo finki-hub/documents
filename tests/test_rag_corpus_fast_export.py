@@ -299,5 +299,5 @@ def test_fast_export_passes_website_assistant_note_to_ingest_metadata(
     assert "iKnow" in note
     assert note not in entries["website/masters-required-documents"].content
     assert (
-        "assistant_note" not in entries["website/masters-admission-conditions"].metadata
+        "assistant_note" not in entries["website/masters-programmes-catalog"].metadata
     )
