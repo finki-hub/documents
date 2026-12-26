@@ -41,7 +41,6 @@ CURATED_SOURCE_FILES: Final = frozenset(
 TITLES = {
     "264_statut_ukim-6.6.2019": "Статут на Универзитетот „Св. Кирил и Методиј“ во Скопје",
     "Pravilnik_studii_prv_vtor_ciklus_FINKI": "Правилник за студии на прв и втор циклус (ФИНКИ)",
-    "Pravilnik_doktorski_studii_po_stara_programa": "Правилник за докторски студии (стара програма)",
     "Zakon_za_formiranje_na_FINKI": "Закон за основање на ФИНКИ",
     "zakon_za_visokoto_obrazovanie_nov": "Закон за високото образование",
     "cenovnik_finki_2024-25-2": "Ценовник на ФИНКИ 2024/25",
