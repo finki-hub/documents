@@ -23,3 +23,8 @@ document = "zakon-zashtita-lichni-podatoci-42-2020"
 status = "not_a_file"
 intermittent = true
 reason = "azlp.mk serves an HTML page instead of the PDF to GitHub-hosted runners (likely bot protection); from other networks the PDF matches raw/."
+
+[[exception]]
+document = "obrasci-doktorski-studii-ukim"
+status = "changed"
+reason = "The raw file keeps only the page's list of study forms, so it never matches the full page; the form links are checked by hand."

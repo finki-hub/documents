@@ -324,3 +324,27 @@ category = "contact"
 content_kind = "prose"
 last_verified = "2026-12-21"
 content_selectors = [".contact-card--info"]
+
+[[sources]]
+id = "doctoral-programme-informatics"
+title = "Докторски студии Информатика (трет циклус): структура по семестри и предмети – ФИНКИ"
+source_url = "https://finki.ukim.mk/studii-2/vidovi-studii/doktorski-studii/id/"
+canonical_url = "https://finki.ukim.mk/studii-2/vidovi-studii/doktorski-studii/id/"
+language = "mk"
+category = "programmes"
+content_kind = "structured"
+last_verified = "2026-12-26"
+content_selectors = [".page-content__body"]
+assistant_note = "Табелата запира на 4. семестар. По акредитираната програма (6 семестри, 180 ЕКТС): петти – два објавени труда (20), меѓународен собир (7), втор докторски семинар (3); шести – трета годишна конференција (4), одбрана (26). Наведи ги сите 6 семестри. Изборни предмети: најмалку 3 различни наставници, најмногу 2 предмети кај ист наставник и најмногу 2 од другата докторска програма на ФИНКИ."
+
+[[sources]]
+id = "doctoral-programme-computer-science-engineering"
+title = "Докторски студии Компјутерски науки и инженерство (трет циклус): структура по семестри и предмети – ФИНКИ"
+source_url = "https://finki.ukim.mk/studii-2/vidovi-studii/doktorski-studii/knid/"
+canonical_url = "https://finki.ukim.mk/studii-2/vidovi-studii/doktorski-studii/knid/"
+language = "mk"
+category = "programmes"
+content_kind = "structured"
+last_verified = "2026-12-26"
+content_selectors = [".page-content__body"]
+assistant_note = "Табелата запира на 5. семестар и во него погрешно има „Финален докторски труд“. По акредитираната програма (6 семестри, 180 ЕКТС): петти – два објавени труда (20), меѓународен собир (7), втор докторски семинар (3); шести – трета годишна конференција (4), одбрана (26). Наведи ги сите 6 семестри. Изборни предмети: најмалку 3 различни наставници, најмногу 2 предмети кај ист наставник и најмногу 2 од другата докторска програма на ФИНКИ."
