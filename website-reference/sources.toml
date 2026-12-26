@@ -170,6 +170,7 @@ category = "forms"
 content_kind = "link-catalog"
 last_verified = "2026-09-07"
 content_selectors = ["main.site-main .page-content__body"]
+assistant_note = "Линкот до Образец 16 (промена на презиме) не работи: датотеката ја нема на сајтот на ФИНКИ (проверено на 26.12.2026). Не давај го тој линк. Кажи дека образецот постои, но моментално не може да се преземе, и упати го студентот да го побара од Студентската служба (studentski@finki.ukim.mk). Другите обрасци се достапни."
 
 [[sources]]
 id = "erasmus"
