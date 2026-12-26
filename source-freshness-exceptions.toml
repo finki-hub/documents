@@ -27,4 +27,4 @@ reason = "azlp.mk serves an HTML page instead of the PDF to GitHub-hosted runner
 [[exception]]
 document = "obrasci-doktorski-studii-ukim"
 status = "changed"
-reason = "The raw file is a snapshot of an HTML page whose menus and scripts change on every visit; the form links are checked by hand."
+reason = "The raw file keeps only the page's list of study forms, so it never matches the full page; the form links are checked by hand."
