@@ -179,12 +179,6 @@ def test_source_config_contains_exact_approved_pages() -> None:
             "procedures",
             "main.site-main .page-content__body",
         ),
-        "transfer-from-another-faculty": (
-            "https://finki.ukim.mk/announcements/soopshtenie-za-prefrluvanje-od-drug-fakultet-10/",
-            "mk",
-            "procedures",
-            "main.site-main .page-content__body",
-        ),
         "course-enrollment-rules": (
             "https://finki.ukim.mk/pravila-za-zapishuvanje-na-predmeti/",
             "mk",
@@ -241,18 +235,6 @@ def test_source_config_contains_exact_approved_pages() -> None:
         ),
         "masters-admission-conditions": (
             "https://finki.ukim.mk/upisi/magisterski-studii/uslovi/",
-            "mk",
-            "studies",
-            ".page-content__body",
-        ),
-        "doctoral-required-documents": (
-            "https://finki.ukim.mk/upisi/doktorski-studii/potrebni-dokumenti/",
-            "mk",
-            "forms",
-            ".page-content__body",
-        ),
-        "doctoral-admission-conditions": (
-            "https://finki.ukim.mk/upisi/doktorski-studii/uslovi/",
             "mk",
             "studies",
             ".page-content__body",
@@ -340,8 +322,8 @@ def test_source_config_contains_exact_approved_pages() -> None:
         )
         for source_id, (url, language, category, selector) in expected.items()
     }
-    assert len(sources) == 34
-    assert sum(source.content_kind == "prose" for source in sources) == 26
+    assert len(sources) == 31
+    assert sum(source.content_kind == "prose" for source in sources) == 23
     assert {
         source.id for source in sources if source.content_kind == "structured"
     } == structured_ids

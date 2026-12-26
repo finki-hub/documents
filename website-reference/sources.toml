@@ -152,16 +152,6 @@ last_verified = "2026-09-07"
 content_selectors = ["main.site-main .page-content__body"]
 
 [[sources]]
-id = "transfer-from-another-faculty"
-source_url = "https://finki.ukim.mk/announcements/soopshtenie-za-prefrluvanje-od-drug-fakultet-10/"
-canonical_url = "https://finki.ukim.mk/announcements/soopshtenie-za-prefrluvanje-od-drug-fakultet-10/"
-language = "mk"
-category = "procedures"
-content_kind = "prose"
-last_verified = "2026-09-07"
-content_selectors = ["main.site-main .page-content__body"]
-
-[[sources]]
 id = "course-enrollment-rules"
 source_url = "https://finki.ukim.mk/pravila-za-zapishuvanje-na-predmeti/"
 canonical_url = "https://finki.ukim.mk/pravila-za-zapishuvanje-na-predmeti/"
@@ -269,28 +259,6 @@ content_kind = "prose"
 last_verified = "2026-09-07"
 content_selectors = [".page-content__body"]
 assistant_note = "Условот „соодветни или сродни студии“ ФИНКИ не го применува: се прифаќа завршен прв циклус од која било област, и од друг факултет. На општо прашање кажи дека областа не е услов, без ограда за сродни студии; другите услови остануваат. Ако прашуваат што пишува на страницата или во конкурсот, цитирај го условот точно и додај ја праксата на ФИНКИ."
-
-[[sources]]
-id = "doctoral-required-documents"
-title = "Потребни документи за упис на трет циклус (докторски) студии – ФИНКИ"
-source_url = "https://finki.ukim.mk/upisi/doktorski-studii/potrebni-dokumenti/"
-canonical_url = "https://finki.ukim.mk/upisi/doktorski-studii/potrebni-dokumenti/"
-language = "mk"
-category = "forms"
-content_kind = "prose"
-last_verified = "2026-09-07"
-content_selectors = [".page-content__body"]
-
-[[sources]]
-id = "doctoral-admission-conditions"
-title = "Услови за упис на трет циклус (докторски) студии – ФИНКИ"
-source_url = "https://finki.ukim.mk/upisi/doktorski-studii/uslovi/"
-canonical_url = "https://finki.ukim.mk/upisi/doktorski-studii/uslovi/"
-language = "mk"
-category = "studies"
-content_kind = "prose"
-last_verified = "2026-09-07"
-content_selectors = [".page-content__body"]
 
 [[sources]]
 id = "international-undergraduate-admissions"
