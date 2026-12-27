@@ -6,31 +6,6 @@
 
 ФИНКИ има 33 договори за размена на студенти, со универзитети во 15 држави.
 
-## Преглед: на кои универзитети можат студентите на ФИНКИ
-
-Во заграда се циклусите: 1 додипломски, 2 магистерски, 3 докторски. Со * се општите договори на УКИМ, чии места се делат со други факултети.
-
-- Австрија: Technikum Wien (1-3), Salzburg (1-3)
-- Бугарија: Veliko Turnovo* (1-3)
-- Германија: Ruhr Bochum (1-2), Bremen City (1), SRH Berlin (1-3)
-- Грција: International Hellenic (1-3)
-- Ерменија: IIAP* (3)
-- Италија: L'Aquila (2), Siena* (1-3)
-- Полска: Bialystok (1-2)
-- Португалија: Trás-os-Montes (1), Guarda (1-3)
-- Романија: Iasi (1-3), Alba Iulia* (1-2)
-- Словачка: Comenius (1-3)
-- Словенија: Ljubljana (1-3), Maribor (1-3), Nova Gorica (1-2)
-- Србија: Niš (1-2)
-- Турција: Izmir University of Economics, Izmir Kâtip Celebi, Selcuk, Burdur Mehmet Akif Ersoy, Trabzon University, Istanbul University, Kadir Has, Mus Alparslan, Isparta* (сите 1-3)
-- Финска: Lapin Yliopisto* (1-3), Lapin Ammattikorkeakoulu* (1-3)
-- Франција: Bretagne Sud (1-3), Lyon 1* (1-2), Caen* (1-3)
-- Хрватска: Zagreb (1-3), Rijeka (1-2), Virovitica (1)
-- Чешка: Olomouc (2-3), Pardubice* (1-3)
-- Швајцарија: Fribourg* (1-3)
-- Шведска: Umeå* (1-3)
-- Шпанија: Elche (1-3), Balearic Islands (1-3), Valladolid* (1-3)
-
 ## Австрија
 
 - **University of Applied Sciences Technikum Wien** (Виена, Австрија), код A WIEN20. Област: информатички и комуникациски технологии. Сите три циклуси, 2 студенти по 5 месеци. Номинација: зимски семестар до 15 март, летен до 15 октомври. Важи 2025-2029. https://www.technikum-wien.at/
